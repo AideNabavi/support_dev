@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Developer Support</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0c0c12;
+    color: #fff;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 680px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.logo {
+    width: 85px;
+    height: 85px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #8657ff, #5032a8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 22px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #92929e;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.section-title {
+    font-size: 17px;
+    margin-bottom: 17px;
+    margin-top: 35px;
+}
+
+.links {
+    display: grid;
+    gap: 12px;
+}
+
+.link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px;
+    background: #171720;
+    border: 1px solid #252532;
+    border-radius: 15px;
+    color: white;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.link-card:hover {
+    background: #20202c;
+    border-color: #805cff;
+    transform: translateY(-2px);
+}
+
+.link-info {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.link-icon {
+    width: 42px;
+    height: 42px;
+    background: #272334;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.link-card small {
+    color: #92929e;
+    display: block;
+    margin-top: 5px;
+}
+
+.arrow {
+    color: #8d71ff;
+    font-size: 20px;
+}
+
+.wallet {
+    background: #171720;
+    border: 1px solid #252532;
+    border-radius: 15px;
+    padding: 18px;
+    margin-bottom: 12px;
+}
+
+.wallet-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.wallet-symbol {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #292438;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.wallet-name {
+    font-weight: bold;
+}
+
+.wallet-network {
+    font-size: 12px;
+    color: #92929e;
+    margin-top: 5px;
+}
+
+.wallet-address {
+    background: #101016;
+    border: 1px solid #292936;
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.wallet-address span {
+    color: #aaaab6;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.copy-btn {
+    background: #7655e8;
+    border: none;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.copy-btn:hover {
+    background: #9278ff;
+}
+
+.note {
+    margin-top: 20px;
+    color: #888895;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    margin-top: 55px;
+    padding-top: 25px;
+    border-top: 1px solid #24242e;
+    color: #777783;
+    font-size: 12px;
+    line-height: 2;
+}
+
+@media(max-width: 480px) {
+    body {
+        padding: 30px 16px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div class="logo">A</div>
+
+    <h1>Developer Support</h1>
+
+    <p>
+        Follow my work, explore my content and
+        support my independent development journey.
+        Every bit of support makes a difference.
+    </p>
+</header>
+
+<h2 class="section-title">Connect With Me</h2>
+
+<div class="links">
+
+    <a class="link-card"
+       href="https://instagram.com/YOUR_USERNAME"
+       target="_blank">
+        <div class="link-info">
+            <div class="link-icon">◎</div>
+            <div>
+                <strong>Instagram</strong>
+                <small>Follow me on Instagram</small>
+            </div>
+        </div>
+        <span class="arrow">↗</span>
+    </a>
+
+    <a class="link-card"
+       href="https://youtube.com/@YOUR_CHANNEL_1"
+       target="_blank">
+        <div class="link-info">
+            <div class="link-icon">▶</div>
+            <div>
+                <strong>YouTube Channel</strong>
+                <small>My first YouTube channel</small>
+            </div>
+        </div>
+        <span class="arrow">↗</span>
+    </a>
+
+    <a class="link-card"
+       href="https://youtube.com/@YOUR_CHANNEL_2"
+       target="_blank">
+        <div class="link-info">
+            <div class="link-icon">▶</div>
+            <div>
+                <strong>YouTube Channel 2</strong>
+                <small>Explore more content</small>
+            </div>
+        </div>
+        <span class="arrow">↗</span>
+    </a>
+
+</div>
+
+<h2 class="section-title">Support My Work</h2>
+
+<p class="note">
+    If you enjoy my applications and projects,
+    you can support my development through cryptocurrency.
+</p>
+
+<div style="margin-top:20px;">
+
+    <div class="wallet">
+        <div class="wallet-top">
+            <div class="wallet-symbol">₿</div>
+            <div>
+                <div class="wallet-name">Bitcoin</div>
+                <div class="wallet-network">BTC Network</div>
+            </div>
+        </div>
+
+        <div class="wallet-address">
+            <span>YOUR_BTC_ADDRESS</span>
+            <button class="copy-btn"
+                onclick="copyAddress(this)">
+                Copy
+            </button>
+        </div>
+    </div>
+
+    <div class="wallet">
+        <div class="wallet-top">
+            <div class="wallet-symbol">Ξ</div>
+            <div>
+                <div class="wallet-name">Ethereum</div>
+                <div class="wallet-network">Ethereum Network</div>
+            </div>
+        </div>
+
+        <div class="wallet-address">
+            <span>YOUR_ETH_ADDRESS</span>
+            <button class="copy-btn"
+                onclick="copyAddress(this)">
+                Copy
+            </button>
+        </div>
+    </div>
+
+    <div class="wallet">
+        <div class="wallet-top">
+            <div class="wallet-symbol">₮</div>
+            <div>
+                <div class="wallet-name">USDT</div>
+                <div class="wallet-network">TRC20 Network</div>
+            </div>
+        </div>
+
+        <div class="wallet-address">
+            <span>YOUR_USDT_ADDRESS</span>
+            <button class="copy-btn"
+                onclick="copyAddress(this)">
+                Copy
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<p class="note">
+    Please make sure you select the correct network
+    before sending any cryptocurrency.
+</p>
+
+<footer>
+    Thank you for supporting independent developers ❤️
+    <br>
+    © 2026 Developer Support. All rights reserved.
+</footer>
+
+</div>
+
+<script>
+async function copyAddress(button) {
+
+    const address = button.parentElement
+        .querySelector("span").textContent.trim();
+
+    if (address.startsWith("YOUR_")) {
+        alert("Please configure the wallet address first.");
+        return;
+    }
+
+    try {
+        await navigator.clipboard.writeText(address);
+
+        button.textContent = "Copied!";
+
+        setTimeout(() => {
+            button.textContent = "Copy";
+        }, 2000);
+
+    } catch (error) {
+        alert("Unable to copy address.");
+    }
+}
+</script>
+
+</body>
+</html>
